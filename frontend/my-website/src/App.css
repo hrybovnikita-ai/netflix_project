@@ -1,0 +1,55 @@
+.netflix-img {
+  width: 200px;
+  height: 100px;
+  display: flex;
+}
+
+.netflix-menu {
+  background-color: rgb(16, 16, 16);
+}
+
+.netflix-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: rgb(16, 16, 16);
+}
+
+.nav-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.netflix-img {
+  width: 150px;
+  height: auto;
+}
+
+.netflix-menu input {
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: 1px solid gray;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-left: 260px;
+  height: 20px;
+  
+}
+
+.signin-btn {
+  cursor: pointer;
+  height: 30px;
+  width: 90px;
+  margin: 6px;
+  background-color: red;
+  border-radius: 2px;
+  font-weight: bold;
+  border: none;
+}
+
+.signin-btn:hover {
+  background-color: blue !important;
+  cursor: pointer;
+}
